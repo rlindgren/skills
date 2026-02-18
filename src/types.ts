@@ -32,6 +32,7 @@ export type AgentType =
   | 'qwen-code'
   | 'replit'
   | 'roo'
+  | 'tentickle'
   | 'trae'
   | 'trae-cn'
   | 'windsurf'

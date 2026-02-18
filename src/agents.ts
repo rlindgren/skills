@@ -322,6 +322,15 @@ export const agents: Record<AgentType, AgentConfig> = {
       return existsSync(join(home, '.roo'));
     },
   },
+  tentickle: {
+    name: 'tentickle',
+    displayName: 'Tentickle',
+    skillsDir: '.agents/skills',
+    globalSkillsDir: join(home, '.tentickle/skills'),
+    detectInstalled: async () => {
+      return existsSync(join(home, '.tentickle'));
+    },
+  },
   trae: {
     name: 'trae',
     displayName: 'Trae',
